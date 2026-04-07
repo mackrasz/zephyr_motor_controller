@@ -1,0 +1,9 @@
+&timers1 {
+	counter {
+		status = "okay";
+	};
+};
+
+&pwm1 {
+	status = "disabled";
+};
